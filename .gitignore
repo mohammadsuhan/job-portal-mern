@@ -1,0 +1,27 @@
+# ================= NODE MODULES =================
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# ================= ENV FILES =================
+.env
+server/.env
+client/.env
+
+# ================= LOG FILES =================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ================= BUILD FILES =================
+client/build/
+
+# ================= OS FILES =================
+.DS_Store
+
+# ================= VS CODE =================
+.vscode/
+
+# ================= OPTIONAL =================
+coverage/
+dist/
